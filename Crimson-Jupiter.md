@@ -19,8 +19,6 @@ This PvP scenario is built around asymmetrical warfare with some roleplaying ele
 
 
 
-<br>
-<br>
 # Credit
 This mission was created by [Highway](https://github.com/milivojm) and [Clarke](https://github.com/JamesTheClarke).
 
