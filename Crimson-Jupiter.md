@@ -3,7 +3,7 @@
 * Time: a variety of presets chosen by the server admin at mission start
 * Weather: clear
 
-This PvP scenario is built around asymmetrical gameplay with some roleplay elements - the recommended player ratio is ca. 5 BluFor per 1 OpFor. A US Army MRAP patrol (BluFor) is tasked to search several locations for hidden weapon caches. An insurgency group dressed as civilians (OpFor) is attempting to inflict heavy casualties on said patrol.
+This PvP scenario is built around asymmetrical warfare with some roleplay elements - the recommended player ratio is ca. 5 BluFor per 1 OpFor. A US Army MRAP patrol (BluFor) is tasked to search several locations for hidden weapon caches. An insurgency group dressed as civilians (OpFor) is attempting to inflict heavy casualties on said patrol.
 
 
 ## Gameplay Mechanics
