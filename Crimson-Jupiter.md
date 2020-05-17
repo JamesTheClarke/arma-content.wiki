@@ -14,7 +14,7 @@ This PvP scenario is built around asymmetrical warfare with some roleplaying ele
 
 
 ## Mission Rules
-1. BluFor is on a "hearts and minds" campaign in a civilian area. **BluFor RoE** is "**Weapons Tight**": Only engage positively identified enemy targets (visibly armed) and get clearance from your team leader before firing the initial shots of a contact. Unless in combat or threatened keep weapons lowered in civilian locations.
+1. BluFor is on a "hearts and minds" campaign in a civilian area. **BluFor RoE** is "**Weapons Tight**": Only engage positively identified enemy targets (visibly armed) and get clearance from your team leader before firing the initial shots of a contact. Unless in combat or threatened keep weapons lowered at all times.
 2. BluFor does not have the authority to make arrests or search civilians (including players). However, BluFor can enter civilian houses to search for weapon caches.
 
 
