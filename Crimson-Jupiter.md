@@ -9,7 +9,7 @@ This PvP scenario is built around asymmetrical warfare featuring some minor role
 ## Gameplay Mechanics
 * ACRE2 Babel is enabled
 * Littlebird pilot and co-pilot seats are restricted to helo pilot roles
-* Littlebird camera thermals and night vision is disabled, regular camera zoom is working fully
+* Littlebird camera thermals and night vision are disabled, regular camera zoom is working fully
 * Each location is populated with AI civilians to mask OpFor's movements
 * Weapon cache spawns are highly randomized to maximize replayability
 * Spawned weapon caches create a map marker visible only to OpFor
