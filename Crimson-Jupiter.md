@@ -22,8 +22,13 @@ This PvP scenario is built around asymmetrical warfare featuring some minor role
 2. BluFor does not have the authority to make arrests or search civilians (including players). However, BluFor can enter civilian houses to search for weapon caches.
 
 
-
-
+## Win Conditions
+### BluFor
+* receives 10 victory points per destroyed weapon cache.
+### OpFor
+* receives 5 victory points per killed BluFor player
+* receives 10 victory points per disabled BluFor vehicle
+The side with more victory points at the end of the mission wins. Mission duration is capped at max. 45min.
 
 # Credit
 This mission was created by [Highway](https://github.com/milivojm) and [Clarke](https://github.com/JamesTheClarke).
