@@ -23,7 +23,7 @@ This PvP scenario is built around asymmetrical warfare featuring some minor role
 
 
 ## Win Conditions
-The side with the most victory points at the end of the mission wins. Mission duration is limited to max. 45min. from the moment players have loaded into the map.
+The side with the most victory points at the end of the mission wins. Scenario duration is limited to max. 45min. from the moment players have loaded into the map.
 ### BluFor
 * receives 10 victory points per destroyed weapon cache.
 ### OpFor
