@@ -7,9 +7,12 @@ This PvP scenario is built around asymmetrical warfare with some roleplaying ele
 
 
 ## Gameplay Mechanics
+* ACRE2 Babel is enabled
+* Littlebird pilot and co-pilot seats are restricted to helo pilot roles.
 * Each location is populated with AI civilians to mask OpFor's movements
 * Weapon cache spawns are highly randomized to maximize replayability
 * Spawned weapon caches create a map marker visible only to OpFor
+* BluFor receives dynamically generated search markers which inform where to search for weapon caches
 * OpFor spawns with invisible backpacks to blend into crowds while being armed
 
 
