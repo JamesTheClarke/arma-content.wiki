@@ -8,6 +8,7 @@ This PvP scenario is built around asymmetrical warfare featuring some minor role
 
 ## Gameplay Mechanics
 * ACRE2 Babel is enabled
+* OpFor has access to 343 radios only
 * Littlebird pilot and co-pilot seats are restricted to helo pilot roles
 * Littlebird camera thermals and night vision are disabled, regular camera zoom is working
 * Each location is populated with AI civilians to mask OpFor's movements
