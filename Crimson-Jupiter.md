@@ -14,7 +14,7 @@ This PvP scenario is built around asymmetrical warfare featuring some minor role
 * Weapon cache spawns are highly randomized to maximize replayability
 * Spawned weapon caches create a map marker visible only to OpFor
 * BluFor receives dynamically generated search markers which inform where to search for weapon caches
-* OpFor spawns with invisible backpacks to blend into crowds while being armed
+* OpFor can hide their gear (by interacting with backpack heaps at their spawn) and dump it back on the ground when needed to simulate concealed weapons
 
 
 ## Mission Rules
