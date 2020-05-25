@@ -9,12 +9,12 @@ This PvP scenario is built around asymmetrical warfare featuring some minor role
 ## Gameplay Mechanics
 * ACRE2 Babel is enabled
 * OpFor has access to 343 radios only
-* Littlebird pilot and co-pilot seats are restricted to helo pilot roles
-* Littlebird camera thermals and night vision are disabled, regular camera zoom is working
-* Each location is populated with AI civilians to mask OpFor's movements
+* BluFor Littlebird pilot and co-pilot seats are restricted to helo pilot roles
+* BluFor Littlebird camera thermals and night vision are disabled, regular camera zoom is working
+* Each location in the AO is populated with AI civilians to mask OpFor's movements
 * Weapon cache spawns are highly randomized to maximize replayability
 * Spawned weapon caches create a map marker visible only to OpFor
-* BluFor receives dynamically generated search markers which inform where to search for weapon caches
+* BluFor receives dynamically generated search markers which inform at what location to search for weapon caches
 * OpFor can hide their gear (by interacting with backpack heaps at their spawn) and dump it back on the ground when needed to simulate concealed weapons
 
 
