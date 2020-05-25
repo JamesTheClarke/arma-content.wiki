@@ -20,7 +20,7 @@ This PvP scenario is built around asymmetrical warfare featuring some minor role
 ## Mission Rules
 1. BluFor is on a "hearts and minds" campaign in a civilian area. **BluFor RoE** is "**Weapons Tight**": Only engage positively identified enemy targets (visibly armed) and get clearance from your team leader before firing the initial shots of a contact. Unless in combat or threatened keep weapons lowered at all times.
 1. BluFor does not have the authority to make arrests or search civilians (including players). However, BluFor can enter civilian houses to search for weapon caches.
-1. OpFor are not fanatics but a small well-trained insurgency struggling for members. As such they are not allowed to conduct suicide attacks (i.g. blowing themselves up to kill unsuspected BluFor players).
+1. OpFor are not fanatics but a small well-trained insurgency struggling for members. As such they are not allowed to conduct suicide attacks (i.e. blowing themselves up to kill unsuspected BluFor players).
 
 
 ## Win Conditions
